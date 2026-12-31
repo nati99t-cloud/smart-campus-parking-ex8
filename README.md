@@ -12,9 +12,9 @@
 3. Verify existing suites remain GREEN (`OcsfPlusFrameworkTest`, `ParkingClientServiceTest`, `ParkingBoardControllerTest`).
 
 ## Verification Checklist
-- [ ] `AvailableState` & `ReservedState` (`test01`) - PASSED
-- [ ] `StandardZoneStrategy` & `PeakHoursPricingStrategy` (`test02`) - PASSED
-- [ ] `AuditLogReservationDecorator` (`test03`) - PASSED
-- [ ] `QuotaValidationDecorator` (`test04`) - PASSED
-- [ ] AI-assisted `test05_maintenanceSpotAndQuotaReleaseRecovery` - PASSED
-- [ ] `SpotEventPublisher` & `AuditSpotObserver` (`test06`) - PASSED
+- [ 1] `AvailableState` & `ReservedState` (`test01`) - PASSED
+- [ 2] `StandardZoneStrategy` & `PeakHoursPricingStrategy` (`test02`) - PASSED
+- [ 3] `AuditLogReservationDecorator` (`test03`) - PASSED
+- [ 4] `QuotaValidationDecorator` (`test04`) - PASSED
+- [ 5] AI-assisted `test05_maintenanceSpotAndQuotaReleaseRecovery` - PASSED
+- [ 6] `SpotEventPublisher` & `AuditSpotObserver` (`test06`) - PASSED
